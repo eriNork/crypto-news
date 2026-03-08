@@ -1,0 +1,75 @@
+2026-03-08 20:07:00,755 [INFO] __main__: 🚀 CryptoNews Bot starting...
+2026-03-08 20:07:04,972 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/getMe "HTTP/1.1 200 OK"
+2026-03-08 20:07:04,973 [INFO] __main__: Bot connected: @terbenrbot (test 2 ai)
+2026-03-08 20:07:05,065 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/getChat "HTTP/1.1 200 OK"
+2026-03-08 20:07:05,065 [INFO] __main__: Channel found: CRYPTO/NEWS
+2026-03-08 20:07:05,065 [INFO] __main__: ✅ All checks passed. Starting news posting loop...
+2026-03-08 20:07:05,066 [INFO] __main__: Posting interval: 4-7 hours
+2026-03-08 20:07:05,066 [INFO] __main__: Dynamic scheduler started. Interval: 4-7 hours
+2026-03-08 20:07:35,082 [INFO] __main__: ==================================================
+2026-03-08 20:07:35,082 [INFO] __main__: Starting posting cycle at 2026-03-08 20:07:35
+2026-03-08 20:07:35,082 [INFO] news_collector: Collecting news from all sources...
+2026-03-08 20:07:35,474 [WARNING] news_collector: CryptoPanic API error: 404 Client Error: Not Found for url: https://cryptopanic.com/api/free/v1/posts/?auth_token=2a44d991a77e1b4d3201a6ee884d8e9e5a982a26&filter=hot&public=true&kind=news
+2026-03-08 20:07:42,180 [INFO] news_collector: Collected 16 articles, 16 unique, top 5 selected
+2026-03-08 20:07:42,180 [INFO] __main__: Found 5 new articles to process
+2026-03-08 20:07:42,180 [INFO] copywriter: Generating post with Claude AI...
+2026-03-08 20:07:59,388 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-03-08 20:07:59,400 [INFO] media_finder: Searching media for query: 'bitcoin cryptocurrency' (prefer_video=True)
+2026-03-08 20:08:00,143 [INFO] media_finder: Found Pexels video: https://videos.pexels.com/video-files/8370541/8370541-sd_640_360_30fps.mp4
+2026-03-08 20:08:00,936 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/sendVideo "HTTP/1.1 400 Bad Request"
+2026-03-08 20:08:00,936 [ERROR] __main__: Telegram error sending post: Message caption is too long
+2026-03-08 20:08:01,109 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/sendMessage "HTTP/1.1 200 OK"
+2026-03-08 20:08:01,109 [INFO] __main__: Sent text fallback post
+2026-03-08 20:08:01,110 [INFO] __main__: Post sent successfully! Articles used: ['Bitcoin ETFs Break 5-Month Streak With 2nd Consecutive Week Of Inflows', 'Spot Bitcoin ETFs post second straight weekly inflows for first time in 5 months', 'What happened to Bitcoin, Ethereum, Solana, and XRP ETFs this week?']
+2026-03-08 20:08:01,110 [INFO] __main__: Next post scheduled in 6.4 hours (22945s)
+2026-03-08 20:08:01,110 [INFO] __main__: Next post at: 2026-03-09 02:30:26
+2026-03-08 20:17:03,374 [INFO] __main__: 🚀 CryptoNews Bot starting...
+2026-03-08 20:17:03,839 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/getMe "HTTP/1.1 200 OK"
+2026-03-08 20:17:03,839 [INFO] __main__: Bot connected: @terbenrbot (test 2 ai)
+2026-03-08 20:17:03,919 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/getChat "HTTP/1.1 200 OK"
+2026-03-08 20:17:03,920 [INFO] __main__: Channel found: CRYPTO/NEWS
+2026-03-08 20:17:03,920 [INFO] __main__: ✅ All checks passed. Starting news posting loop...
+2026-03-08 20:17:03,920 [INFO] __main__: Posting interval: 4-7 hours
+2026-03-08 20:17:03,920 [INFO] __main__: Dynamic scheduler started. Interval: 4-7 hours
+2026-03-08 20:17:33,934 [INFO] __main__: ==================================================
+2026-03-08 20:17:33,934 [INFO] __main__: Starting posting cycle at 2026-03-08 20:17:33
+2026-03-08 20:17:33,934 [INFO] news_collector: Collecting news from all sources...
+2026-03-08 20:17:34,252 [WARNING] news_collector: CryptoPanic API error: 404 Client Error: Not Found for url: https://cryptopanic.com/api/free/v1/posts/?auth_token=2a44d991a77e1b4d3201a6ee884d8e9e5a982a26&filter=hot&public=true&kind=news
+2026-03-08 20:17:39,003 [INFO] news_collector: Collected 15 articles, 15 unique, top 5 selected
+2026-03-08 20:17:39,003 [INFO] __main__: Found 5 new articles to process
+2026-03-08 20:17:39,003 [INFO] copywriter: Generating post with Claude AI...
+2026-03-08 20:17:56,564 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-03-08 20:17:56,575 [INFO] media_finder: Searching media for query: 'bitcoin gold' (prefer_video=False)
+2026-03-08 20:17:57,567 [INFO] media_finder: Fetched Pexels photo: https://images.pexels.com/photos/14358445/pexels-photo-14358445.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+2026-03-08 20:17:57,798 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/sendPhoto "HTTP/1.1 400 Bad Request"
+2026-03-08 20:17:57,798 [ERROR] __main__: Telegram error sending post: Message caption is too long
+2026-03-08 20:17:57,936 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/sendMessage "HTTP/1.1 200 OK"
+2026-03-08 20:17:57,937 [INFO] __main__: Sent text fallback post
+2026-03-08 20:17:57,937 [INFO] __main__: Post sent successfully! Articles used: ['Bitcoin ETFs Break 5-Month Streak With 2nd Consecutive Week Of Inflows', 'What happened to Bitcoin, Ethereum, Solana, and XRP ETFs this week?', 'Bitcoin approaches 20mln mined – Does it make BTC scarcity undeniable?']
+2026-03-08 20:17:57,937 [INFO] __main__: Next post scheduled in 6.3 hours (22580s)
+2026-03-08 20:17:57,937 [INFO] __main__: Next post at: 2026-03-09 02:34:17
+2026-03-08 20:21:16,268 [INFO] __main__: 🚀 CryptoNews Bot starting...
+2026-03-08 20:21:16,722 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/getMe "HTTP/1.1 200 OK"
+2026-03-08 20:21:16,722 [INFO] __main__: Bot connected: @terbenrbot (test 2 ai)
+2026-03-08 20:21:16,856 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/getChat "HTTP/1.1 200 OK"
+2026-03-08 20:21:16,857 [INFO] __main__: Channel found: CRYPTO/NEWS
+2026-03-08 20:21:16,857 [INFO] __main__: ✅ All checks passed. Starting news posting loop...
+2026-03-08 20:21:16,857 [INFO] __main__: Posting interval: 4-7 hours
+2026-03-08 20:21:16,857 [INFO] __main__: Dynamic scheduler started. Interval: 4-7 hours
+2026-03-08 20:21:46,866 [INFO] __main__: ==================================================
+2026-03-08 20:21:46,866 [INFO] __main__: Starting posting cycle at 2026-03-08 20:21:46
+2026-03-08 20:21:46,866 [INFO] news_collector: Collecting news from all sources...
+2026-03-08 20:21:48,935 [WARNING] news_collector: CryptoPanic API error: 404 Client Error: Not Found for url: https://cryptopanic.com/api/free/v1/posts/?auth_token=2a44d991a77e1b4d3201a6ee884d8e9e5a982a26&filter=hot&public=true&kind=news
+2026-03-08 20:21:52,764 [INFO] news_collector: Collected 15 articles, 15 unique, top 5 selected
+2026-03-08 20:21:52,764 [INFO] __main__: Found 5 new articles to process
+2026-03-08 20:21:52,764 [INFO] copywriter: Generating post with Claude AI...
+2026-03-08 20:22:11,058 [INFO] httpx: HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-03-08 20:22:11,071 [INFO] media_finder: Searching media for query: 'bitcoin cryptocurrency' (prefer_video=False)
+2026-03-08 20:22:12,143 [INFO] media_finder: Fetched Pexels photo: https://images.pexels.com/photos/730564/pexels-photo-730564.jpeg?auto=compress&cs=tinysrgb&h=650&w=940
+2026-03-08 20:22:12,425 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/sendPhoto "HTTP/1.1 400 Bad Request"
+2026-03-08 20:22:12,425 [ERROR] __main__: Telegram error sending post: Message caption is too long
+2026-03-08 20:22:12,560 [INFO] httpx: HTTP Request: POST https://api.telegram.org/bot8771217391:AAFdHu2lRo-WHL757DhPMW-oiA_LQozpzgs/sendMessage "HTTP/1.1 200 OK"
+2026-03-08 20:22:12,561 [INFO] __main__: Sent text fallback post
+2026-03-08 20:22:12,561 [INFO] __main__: Post sent successfully! Articles used: ['Bitcoin ETFs Break 5-Month Streak With 2nd Consecutive Week Of Inflows', 'What happened to Bitcoin, Ethereum, Solana, and XRP ETFs this week?', 'Bitcoin approaches 20mln mined – Does it make BTC scarcity undeniable?']
+2026-03-08 20:22:12,561 [INFO] __main__: Next post scheduled in 5.5 hours (19698s)
+2026-03-08 20:22:12,561 [INFO] __main__: Next post at: 2026-03-09 01:50:30
